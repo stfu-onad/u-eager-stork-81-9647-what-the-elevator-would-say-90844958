@@ -1,0 +1,6 @@
+Entry verified by running: python3 main.py (twice, identical output)
+Slug: u-eager-stork-81-9647-what-the-elevator-would-say-90844958
+Limit: 1-120 characters, single line
+Length: 110 characters
+
+Going down? Me too — emotionally. I've carried 4,000 people and not one of them said thank you to the buttons.
